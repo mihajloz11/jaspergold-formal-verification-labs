@@ -1,0 +1,9 @@
+Terminal:
+
+source jaspergo
+jg
+
+
+Inside the JasperGold console:
+
+source do.tcl
